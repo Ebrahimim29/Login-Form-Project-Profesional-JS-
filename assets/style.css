@@ -1,0 +1,71 @@
+button{
+    background: greenyellow;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.491);
+    cursor: pointer;
+    transition: all 500ms;
+    font-family: inherit;
+    font-weight: bolder;
+    border: none;
+    margin-top: 5px;
+}
+button:hover{
+    background: aqua !important;
+}
+/* فرم ثبت نام مدرن */
+.signup-form{
+    background: #fff;
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+.signup-form h2{
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #333;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.form-group label{
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 0.2rem;
+}
+.form-group input{
+    padding: 0.7rem 0.9rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #f9f9f9;
+    transition: border-color 0.3s;
+}
+.form-group input:focus{
+    border-color: #7ed957;
+    outline: none;
+}
+
+/* استایلهای اضافی برای فرم لاگین */
+.login-form{
+    background-color: #ffffff;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.9);
+}
+.login-form button{
+    width: 100%;
+    margin-top: 1rem;
+    background: #4caf50;
+    color: white;
+    font-size: 1.1rem;
+
+}
